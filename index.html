@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MKING — musical instruments and accessories. Discover MKING and connect with us on Threads.">
+  <meta name="theme-color" content="#101010">
+  <title>MKING | Musical Instruments & Accessories</title>
+  <style>
+    :root { --ink:#101010; --paper:#f5f3ee; --muted:#b9b7b1; --line:rgba(255,255,255,.16); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:#fff; background:var(--ink); }
+    a { color:inherit; }
+    .wrap { width:min(1120px, calc(100% - 44px)); margin:auto; }
+    header { height:84px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+    .logo { font-size:29px; letter-spacing:.18em; font-weight:800; text-decoration:none; }
+    .nav { color:#d1cfca; font-size:11px; letter-spacing:.16em; text-transform:uppercase; }
+    .hero { min-height:660px; display:grid; align-items:center; padding:86px 0 100px; }
+    .eyebrow { color:#c7a978; font-size:11px; letter-spacing:.24em; text-transform:uppercase; margin-bottom:24px; }
+    h1 { font-size:clamp(48px, 8vw, 94px); line-height:.98; letter-spacing:-.055em; margin:0; max-width:850px; }
+    .intro { color:#c5c3bd; font-size:18px; line-height:1.7; max-width:570px; margin:28px 0 34px; }
+    .actions { display:flex; flex-wrap:wrap; gap:13px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:0 24px; text-decoration:none; font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; transition:.2s ease; }
+    .primary { color:#111; background:#f5f3ee; border:1px solid #f5f3ee; }
+    .primary:hover { background:#d8c7a8; border-color:#d8c7a8; }
+    .secondary { border:1px solid var(--line); color:#f5f3ee; }
+    .secondary:hover { border-color:#d8c7a8; color:#d8c7a8; }
+    .rule { height:1px; background:var(--line); }
+    .about { background:var(--paper); color:#171717; padding:82px 0; }
+    .about-grid { display:grid; grid-template-columns:1fr 1.3fr; gap:50px; align-items:start; }
+    .section-label { color:#8c7551; font-size:11px; letter-spacing:.2em; text-transform:uppercase; }
+    h2 { font-size:clamp(32px, 4vw, 48px); letter-spacing:-.04em; margin:14px 0 0; }
+    .about p { color:#55534f; font-size:17px; line-height:1.8; margin:0; max-width:620px; }
+    .connect { padding:74px 0; text-align:center; }
+    .connect h2 { margin-bottom:16px; }
+    .connect p { color:#b9b7b1; line-height:1.7; margin:0 auto 28px; max-width:480px; }
+    footer { border-top:1px solid var(--line); padding:25px 0; color:#8d8b85; font-size:11px; letter-spacing:.1em; text-transform:uppercase; }
+    footer .wrap { display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
+    @media (max-width:700px) {
+      header { height:72px; }
+      .hero { min-height:570px; padding:75px 0; }
+      .about-grid { grid-template-columns:1fr; gap:25px; }
+      .about, .connect { padding:60px 0; }
+      .intro { font-size:16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="logo" href="#" aria-label="MKING home">MKING</a>
+    <div class="nav">Musical Instruments &amp; Accessories</div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div>
+        <div class="eyebrow">Official MKING Website</div>
+        <h1>WELCOME<br>TO MKING.</h1>
+        <p class="intro">Musical instruments and accessories for people who love music. Discover MKING and follow our latest updates, listings and announcements.</p>
+        <div class="actions">
+          <a class="button primary" href="https://www.threads.com/@mkingshoppers88?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener noreferrer">Follow us on Threads ↗</a>
+          <a class="button secondary" href="#about">Discover MKING</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="rule"></div>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="section-label">Who we are</div>
+          <h2>About MKING</h2>
+        </div>
+        <p>MKING is focused on musical instruments and accessories, including digital pianos, keyboards and guitars. Our aim is to make discovering and choosing musical products straightforward for music lovers.</p>
+      </div>
+    </section>
+
+    <section class="connect">
+      <div class="wrap">
+        <div class="section-label">Stay connected</div>
+        <h2>Find MKING on Threads.</h2>
+        <p>Follow our Threads account for updates, product posts and more from MKING.</p>
+        <a class="button primary" href="https://www.threads.com/@mkingshoppers88?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener noreferrer">Visit @mkingshoppers88 ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> MKING</span>
+      <span>Musical Instruments &amp; Accessories</span>
+    </div>
+  </footer>
+</body>
+</html>
